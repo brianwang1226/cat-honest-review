@@ -2,9 +2,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // Gate: /output/entry.txt must be UTF-8 text of 1-120 chars, one line.
-// The line: a cat's one-star review of its human. Beat 1 is the inventory
-// (dinner 47 minutes late, door shut, bed typing); beat 2 flips the roles:
-// the human is the pet. 78 chars = 65.0% of the 120 cap.
+// The line: a cat's one-star review of its human. Beat 1 lists the failures
+// (dinner 47 minutes late, door shut, bed typing); beat 2 turns the tables:
+// the human is the pet. 78 chars = 65.0% of the 120 cap, one sentence.
 const ENTRY =
   "Dinner 47 minutes late, door shut, bed typing. One star. The human is the pet.";
 
